@@ -1,0 +1,15 @@
+# ПК 2.5 — стандарты кодирования Dart/Flutter
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  language:
+    strict-casts: true
+
+linter:
+  rules:
+    always_declare_return_types: true
+    avoid_print: true
+    prefer_const_constructors: true
+    prefer_final_locals: true
+    sized_box_for_whitespace: true
+    use_key_in_widget_constructors: true
